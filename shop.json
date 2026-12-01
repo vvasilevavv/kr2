@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "title": "Когтеточка",
+    "vendor_code": "111",
+    "description": "Высота 50 см",
+    "price": 1500,
+    "img": "images/p1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Мячики",
+    "vendor_code": "222",
+    "description": "Комплект 4 штуки",
+    "price": 200,
+    "img": "images/p2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Мышь",
+    "vendor_code": "333",
+    "description": "Развивающая игрушка",
+    "price": 150,
+    "img": "images/p3.webp"
+  },
+  {
+    "id": "4",
+    "title": "Пуходерка",
+    "vendor_code": "444",
+    "description": "Металлическое основание",
+    "price": 600,
+    "img": "images/p4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Рукавица",
+    "vendor_code": "555",
+    "description": "Синий цвет",
+    "price": 500,
+    "img": "images/p5.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Двойная миска",
+    "vendor_code": "666",
+    "description": "Объем 350 мл",
+    "price": 460,
+    "img": "images/p6.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Лоток",
+    "vendor_code": "777",
+    "description": "Бежевый цвет",
+    "price": 1200,
+    "img": "images/p7.webp"
+  },
+  {
+    "id": "8",
+    "title": "Закрытая лежанка",
+    "vendor_code": "888",
+    "description": "Теплый мех",
+    "price": 900,
+    "img": "images/p8.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Гамак",
+    "vendor_code": "999",
+    "description": "Крепление в комплекте",
+    "price": 1100,
+    "img": "images/p9.jpg"
+  },
+  {
+    "id": "10",
+    "title": "Костюм",
+    "vendor_code": "990",
+    "description": "Ручная работа",
+    "price": 900,
+    "img": "images/p10.webp"
+  },
+  {
+    "id": "11",
+    "title": "Ошейник с трекером",
+    "vendor_code": "1600",
+    "description": "Розовый цвет",
+    "price": 1100,
+    "img": "images/p11.webp"
+  }
+]

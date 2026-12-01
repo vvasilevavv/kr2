@@ -1,0 +1,36 @@
+.card-subtitle {
+  margin-top: 1.5rem;
+}
+
+.people {
+  align-self: center;
+  height: 300px;
+  width: fit-content;
+}
+
+
+/* CSS для index.html */
+@media (max-width: 576px) { /* Фикс для мобильных устройств с экраном <576px */
+    table {                 /* 1. Запрещаем таблице быть шире экрана */
+        width: 100% !important;
+        table-layout: fixed; /* Жестко фиксируем колонки  */
+    }
+
+    /* 2. Запрещаем тексту и картинкам вылезать за границы ячеек */
+    td {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    /* 3. Уменьшаем картинки, чтобы они влезали в экран */
+    td img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* 4. Убираем жесткие отступы у заголовков и параграфов внутри таблицы */
+    td h1, td h2, td h3, td p {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+}
